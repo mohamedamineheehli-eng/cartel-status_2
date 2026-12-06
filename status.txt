@@ -1,0 +1,2 @@
+STATUS=ALLOW
+MSG=New Update Version
