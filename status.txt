@@ -1,2 +1,2 @@
-STATUS=ALLOW
+STATUS=STOP
 MSG=New Update Version
